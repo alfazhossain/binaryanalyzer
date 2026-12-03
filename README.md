@@ -191,7 +191,7 @@ python3 binary_analyzer.py ./vuln_app
 
 ## 📊 Output Sections
 
-Tool টি following sections এ information provide করে:
+Tool following sections এ information provide:
 
 ### 1. 📁 FILE TYPE & BASIC INFO
 - File format (ELF, PE)
